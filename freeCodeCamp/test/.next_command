@@ -195,3 +195,10 @@ find
 mkdir ./client/assets/fonts
 touch client/assets/fonts/roboto-bold.woff
 touch client/assets/fonts/roboto-light.woff
+__vsc_prompt_cmd_original
+find name client/assets/fonts
+find -name client/assets/fonts
+find -name fonts
+find -wholename client/assets/fonts
+find -name fonts
+find client/assets/fonts
