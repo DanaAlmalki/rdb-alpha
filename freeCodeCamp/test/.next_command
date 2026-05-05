@@ -168,3 +168,4 @@ cd images
 background.jp
 touch background.jpg
 cd ../../..
+cd images
