@@ -167,3 +167,4 @@ mkdir images
 cd images
 background.jp
 touch background.jpg
+cd ../../..
