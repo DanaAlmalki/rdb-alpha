@@ -71,3 +71,4 @@ more LICENSE-MIT
 __vsc_prompt_cmd_original
 CLERA
 clear
+ls --color=auto
